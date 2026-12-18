@@ -1,0 +1,17 @@
+# Local builds, QA fixtures, test reports and downloaded dependencies
+**/bin/
+**/obj/
+/output/
+/dist/
+/_deps/
+/NfsMwModTool/*.nfsmw-manifest.json
+
+# IDE and machine settings
+.vs/
+*.user
+*.suo
+*.userprefs
+*.local.json
+.env
+.env.*
+!.env.example

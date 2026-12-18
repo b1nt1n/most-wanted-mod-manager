@@ -1,0 +1,30 @@
+[
+  {
+    "Id": "widescreen-fix",
+    "Name": "Widescreen Fix",
+    "Author": "ThirteenAG, Aero_",
+    "TitleRu": "Широкий экран",
+    "TitleEn": "Widescreen support",
+    "DescriptionRu": "Исправляет растянутую картинку и положение игрового интерфейса на широком экране.",
+    "DescriptionEn": "Fixes stretched graphics and places the game interface correctly on widescreen displays.",
+    "Plugin": "NFSMostWanted.WidescreenFix.asi",
+    "DownloadUrl": "https://github.com/ThirteenAG/WidescreenFixesPack/releases/download/nfsmw/NFSMostWanted.WidescreenFix.zip",
+    "AuthorUrl": "https://github.com/ThirteenAG/WidescreenFixesPack/releases/tag/nfsmw",
+    "Length": 8911715,
+    "Sha256": "7BE912197AC19134D5A64DFE61225E4EF85D612C4F64B96045727C3BF6735DF4"
+  },
+  {
+    "Id": "mwfixes",
+    "Name": "MWFixes",
+    "Author": "GrimMaple",
+    "TitleRu": "Исправление вылетов",
+    "TitleEn": "Crash fixes",
+    "DescriptionRu": "Исправляет некоторые вылеты, в том числе при появлении полицейских заграждений.",
+    "DescriptionEn": "Fixes several crashes, including one that can happen when police roadblocks appear.",
+    "Plugin": "MWFixes.asi",
+    "DownloadUrl": "https://github.com/GrimMaple/mwfixes/releases/download/1.0.1/mwfixes.zip",
+    "AuthorUrl": "https://github.com/GrimMaple/mwfixes/releases/tag/1.0.1",
+    "Length": 572134,
+    "Sha256": "BFC5DD3EAAF5534C2CFD831BF12E00A8D4AE43B522BEB16814D29D8D582D0497"
+  }
+]

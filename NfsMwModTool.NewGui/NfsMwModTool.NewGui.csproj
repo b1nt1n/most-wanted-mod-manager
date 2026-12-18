@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>NfsMwModTool.NewGui</AssemblyName>
+    <AssemblyName Condition="'$(PublishSingleFile)' == 'true'">MWMM</AssemblyName>
+    <RootNamespace>NfsMwModTool.NewGui</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\*.svg" LogicalName="Assets.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Assets\Onest-*.ttf" LogicalName="Assets.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Assets\logo.png;Assets\logo-light.png;Assets\garage-dark.png;Assets\garage-light.png" LogicalName="Assets.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(ApplicationIcon)" LogicalName="Assets.app.ico" />
+    <EmbeddedResource Include="Assets\recommended_mods.json" LogicalName="recommended_mods.json" />
+    <PackageReference Include="Svg" Version="3.4.8" />
+  </ItemGroup>
+</Project>

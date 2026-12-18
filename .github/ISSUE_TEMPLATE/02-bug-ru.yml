@@ -1,0 +1,40 @@
+name: Сообщить об ошибке (Русский)
+description: Расскажите о вылете или другой проблеме в MWMM.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Отчёты видны всем. Скройте личные пути в журналах и на скриншотах. Не прикладывайте файлы игры и сохранения.
+  - type: input
+    id: version
+    attributes:
+      label: Версия MWMM
+      placeholder: "0.1.0-beta.1"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Версия Windows
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: mod
+    attributes:
+      label: Название мода и ссылка, если ошибка связана с модом
+      placeholder: "Укажите версию и другие активные моды."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить ошибку
+      placeholder: "Какой файл вы выбрали? На что нажали дальше?"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Ожидаемый и фактический результат
+      placeholder: "Чего вы ожидали? Что произошло? Если появилось сообщение об ошибке, приведите его текст."
+    validations:
+      required: true

@@ -1,0 +1,40 @@
+name: Bug report (English)
+description: Report a crash or unexpected behavior in MWMM.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports are public. Remove personal paths from logs and screenshots. Do not upload game files or saves.
+  - type: input
+    id: version
+    attributes:
+      label: MWMM version
+      placeholder: "0.1.0-beta.1"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: mod
+    attributes:
+      label: Mod name and link, if relevant
+      placeholder: "Include the version and any other active mods."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "Which file did you select? What did you click next?"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+      placeholder: "What did you expect? What happened instead? Include the exact error if available."
+    validations:
+      required: true
