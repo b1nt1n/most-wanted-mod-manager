@@ -10,7 +10,7 @@ using System.Threading;
 
 if (args.Length < 1)
 {
-    Console.Error.WriteLine("Usage: NfsMwVltProbe.Net48.exe <NFS-VltEd.exe>");
+    Console.Error.WriteLine("Usage: NfsMwVltHost.Net48.exe <NFS-VltEd.exe>");
     return 1;
 }
 

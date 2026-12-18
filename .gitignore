@@ -1,10 +1,10 @@
-# Local builds, QA fixtures, test reports and downloaded dependencies
+# Local builds and downloaded dependencies
 **/bin/
 **/obj/
 /output/
 /dist/
 /_deps/
-/NfsMwModTool/*.nfsmw-manifest.json
+/src/NfsMwModTool/*.nfsmw-manifest.json
 
 # IDE and machine settings
 .vs/

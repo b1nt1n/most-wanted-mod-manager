@@ -24,6 +24,6 @@ If a mod needs Binary or NFS-VltEd, select **Download and set up**. MWMM checks 
 
 Close the game. Under **Mods → My mods**, choose **Remove and restore files**. MWMM backs up profiles before installation and updates. Keep an independent copy of your saves while testing the beta.
 
-[Dark theme](docs/screenshots/en-dark.png) · [Light theme](docs/screenshots/en-light.png) · [Build from source](BUILD.md) · [MIT](LICENSE) · [Third-party notices](THIRD-PARTY.md)
+[Dark theme](docs/screenshots/en-dark.png) · [Light theme](docs/screenshots/en-light.png) · [MIT](LICENSE) · [Third-party notices](THIRD-PARTY.md)
 
 Unofficial project by b1nt1n. This project is not endorsed by or affiliated with EA or its licensors.
